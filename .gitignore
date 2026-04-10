@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env / env files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# Generated outputs
+outputs/
+**/outputs/
+*.jsonl
+
+# KB JSON files
+KB/**/*.json
+data/KB/**/*.json
+
+# Local processed data artifacts
+data/merged_dataset_all.json
+data/KB/knowledge_base_emb/
+data/KB/knowledge_base_emb.tar.gz
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+
+# Logs and temp files
+*.log
+*.out
+*.err
+*.tmp
+*.temp
+*.pid
+
+.cache/
+/images/
+.codex
+
+.api_keys.sh
+data/.api_keys.sh
