@@ -50,3 +50,5 @@ data/KB/knowledge_base_emb.tar.gz
 
 .api_keys.sh
 data/.api_keys.sh
+
+run_data_process_loop.sh
