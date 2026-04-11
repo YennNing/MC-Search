@@ -25,7 +25,7 @@
 <br/>
 
 [🚀 Quick Start](#-quick-start) •
-[📄 papr](#-papr) •
+[📄 paper](#-paper) •
 [📦 Dataset](#-dataset-card) •
 [🧪 Run Experiments](#-run-experiments) •
 [🗂️ Project Structure](#️-project-structure) •
@@ -44,7 +44,7 @@
 
 ---
 
-## 📄 papr
+## 📄 paper
 
 - **Title**: [*MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains*](https://openreview.net/forum?id=JEGDp1E4OH
 )
